@@ -1,51 +1,51 @@
 {
-  "last_update": "2026-12-08 19:18:00 UTC",
+  "last_update": "2026-12-09 04:13:28 UTC",
   "cities": [
     {
       "city": "Lahore",
-      "temperature": 12.99,
-      "humidity": 82,
+      "temperature": 14.99,
+      "humidity": 55,
       "description": "smoke",
       "sunrise": 1796781022,
       "sunset": 1796817571
     },
     {
       "city": "Islamabad",
-      "temperature": 9.35,
-      "humidity": 76,
-      "description": "overcast clouds",
+      "temperature": 11.02,
+      "humidity": 67,
+      "description": "clear sky",
       "sunrise": 1796781624,
       "sunset": 1796817550
     },
     {
       "city": "Multan",
-      "temperature": 14.94,
-      "humidity": 88,
-      "description": "mist",
+      "temperature": 15.94,
+      "humidity": 82,
+      "description": "drizzle",
       "sunrise": 1796781524,
       "sunset": 1796818446
     },
     {
       "city": "Depalpur",
-      "temperature": 19.22,
-      "humidity": 53,
+      "temperature": 25.22,
+      "humidity": 43,
       "description": "clear sky",
       "sunrise": 1796779616,
       "sunset": 1796818397
     },
     {
       "city": "Okara",
-      "temperature": 14.9,
-      "humidity": 26,
-      "description": "clear sky",
+      "temperature": 17.94,
+      "humidity": 18,
+      "description": "scattered clouds",
       "sunrise": 1796781135,
       "sunset": 1796817889
     },
     {
       "city": "Basirpur",
-      "temperature": 15.39,
-      "humidity": 26,
-      "description": "clear sky",
+      "temperature": 18.01,
+      "humidity": 21,
+      "description": "few clouds",
       "sunrise": 1796781012,
       "sunset": 1796817828
     }
