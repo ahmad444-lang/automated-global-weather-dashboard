@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-18 14:40:11 UTC",
+  "last_update": "2026-12-18 19:28:39 UTC",
   "cities": [
     {
       "city": "Lahore",
-      "temperature": 13.99,
-      "humidity": 62,
+      "temperature": 11.99,
+      "humidity": 71,
       "description": "smoke",
-      "sunrise": 1797558974,
-      "sunset": 1797595313
+      "sunrise": 1797645408,
+      "sunset": 1797681737
     },
     {
       "city": "Islamabad",
-      "temperature": 11.58,
-      "humidity": 61,
-      "description": "broken clouds",
-      "sunrise": 1797559586,
-      "sunset": 1797595283
+      "temperature": 10.47,
+      "humidity": 68,
+      "description": "overcast clouds",
+      "sunrise": 1797646020,
+      "sunset": 1797681706
     },
     {
       "city": "Multan",
-      "temperature": 15.94,
-      "humidity": 63,
+      "temperature": 12.94,
+      "humidity": 76,
       "description": "smoke",
-      "sunrise": 1797559470,
-      "sunset": 1797596194
+      "sunrise": 1797645903,
+      "sunset": 1797682618
     },
     {
       "city": "Depalpur",
-      "temperature": 19.22,
-      "humidity": 35,
-      "description": "broken clouds",
-      "sunrise": 1797557534,
-      "sunset": 1797596174
+      "temperature": 16.22,
+      "humidity": 43,
+      "description": "few clouds",
+      "sunrise": 1797643966,
+      "sunset": 1797682600
     },
     {
       "city": "Okara",
-      "temperature": 14.25,
-      "humidity": 25,
-      "description": "broken clouds",
-      "sunrise": 1797559084,
-      "sunset": 1797595635
+      "temperature": 13.07,
+      "humidity": 27,
+      "description": "overcast clouds",
+      "sunrise": 1797645517,
+      "sunset": 1797682059
     },
     {
       "city": "Basirpur",
-      "temperature": 14.82,
-      "humidity": 26,
-      "description": "broken clouds",
-      "sunrise": 1797558960,
-      "sunset": 1797595575
+      "temperature": 13.37,
+      "humidity": 28,
+      "description": "overcast clouds",
+      "sunrise": 1797645393,
+      "sunset": 1797681999
     }
   ]
 }
