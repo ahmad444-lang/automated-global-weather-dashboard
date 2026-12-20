@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-20 16:50:21 UTC",
+  "last_update": "2026-12-20 20:27:13 UTC",
   "cities": [
     {
       "city": "Lahore",
-      "temperature": 14.94,
-      "humidity": 31,
-      "description": "broken clouds",
-      "sunrise": 1797731840,
-      "sunset": 1797768162
+      "temperature": 13.38,
+      "humidity": 17,
+      "description": "overcast clouds",
+      "sunrise": 1797818271,
+      "sunset": 1797854589
     },
     {
       "city": "Islamabad",
-      "temperature": 12.13,
-      "humidity": 77,
+      "temperature": 11.58,
+      "humidity": 84,
       "description": "overcast clouds",
-      "sunrise": 1797732452,
-      "sunset": 1797768131
+      "sunrise": 1797818883,
+      "sunset": 1797854557
     },
     {
       "city": "Multan",
-      "temperature": 14.97,
-      "humidity": 26,
-      "description": "broken clouds",
-      "sunrise": 1797732335,
-      "sunset": 1797769044
+      "temperature": 12.67,
+      "humidity": 28,
+      "description": "clear sky",
+      "sunrise": 1797818766,
+      "sunset": 1797855471
     },
     {
       "city": "Depalpur",
-      "temperature": 18.22,
-      "humidity": 37,
+      "temperature": 15.22,
+      "humidity": 51,
       "description": "overcast clouds",
-      "sunrise": 1797730397,
-      "sunset": 1797769026
+      "sunrise": 1797816827,
+      "sunset": 1797855453
     },
     {
       "city": "Okara",
-      "temperature": 16.23,
-      "humidity": 25,
-      "description": "broken clouds",
-      "sunrise": 1797731949,
-      "sunset": 1797768484
+      "temperature": 14.9,
+      "humidity": 26,
+      "description": "overcast clouds",
+      "sunrise": 1797818380,
+      "sunset": 1797854911
     },
     {
       "city": "Basirpur",
-      "temperature": 16.69,
-      "humidity": 24,
-      "description": "few clouds",
-      "sunrise": 1797731825,
-      "sunset": 1797768424
+      "temperature": 14.55,
+      "humidity": 28,
+      "description": "broken clouds",
+      "sunrise": 1797818256,
+      "sunset": 1797854851
     }
   ]
 }
