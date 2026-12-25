@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-25 17:03:38 UTC",
+  "last_update": "2026-12-25 22:02:18 UTC",
   "cities": [
     {
       "city": "Lahore",
-      "temperature": 13.99,
-      "humidity": 94,
-      "description": "thunderstorm",
-      "sunrise": 1798163980,
-      "sunset": 1798200310
+      "temperature": 10.99,
+      "humidity": 93,
+      "description": "overcast clouds",
+      "sunrise": 1798250404,
+      "sunset": 1798286744
     },
     {
       "city": "Islamabad",
-      "temperature": 14.35,
-      "humidity": 85,
+      "temperature": 13.8,
+      "humidity": 88,
       "description": "moderate rain",
-      "sunrise": 1798164592,
-      "sunset": 1798200279
+      "sunrise": 1798251015,
+      "sunset": 1798286714
     },
     {
       "city": "Multan",
-      "temperature": 13.94,
-      "humidity": 82,
-      "description": "mist",
-      "sunrise": 1798164476,
-      "sunset": 1798201192
+      "temperature": 10.94,
+      "humidity": 93,
+      "description": "fog",
+      "sunrise": 1798250900,
+      "sunset": 1798287625
     },
     {
       "city": "Depalpur",
-      "temperature": 22.22,
-      "humidity": 49,
+      "temperature": 20.22,
+      "humidity": 58,
       "description": "overcast clouds",
-      "sunrise": 1798162539,
-      "sunset": 1798201173
+      "sunrise": 1798248964,
+      "sunset": 1798287605
     },
     {
       "city": "Okara",
-      "temperature": 14.64,
-      "humidity": 56,
-      "description": "clear sky",
-      "sunrise": 1798164089,
-      "sunset": 1798200632
+      "temperature": 11.85,
+      "humidity": 68,
+      "description": "light rain",
+      "sunrise": 1798250513,
+      "sunset": 1798287066
     },
     {
       "city": "Basirpur",
-      "temperature": 15.37,
-      "humidity": 55,
-      "description": "clear sky",
-      "sunrise": 1798163966,
-      "sunset": 1798200572
+      "temperature": 14.51,
+      "humidity": 64,
+      "description": "broken clouds",
+      "sunrise": 1798250390,
+      "sunset": 1798287006
     }
   ]
 }
